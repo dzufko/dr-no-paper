@@ -1,0 +1,82 @@
+.btn-primary{
+    --bs-btn-bg: #e15206;
+    --bs-btn-border-color: #e15206;
+    --bs-btn-hover-bg: #c34404;
+    --bs-btn-hover-border-color: #c34404;
+    --bs-btn-active-bg: #a93703;
+    --bs-btn-active-border-color: #a93703;
+    --bs-btn-color: #fff;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-color: #fff;
+    
+    --bs-btn-disabled-color:gray;
+    --bs-btn-disabled-bg:white;
+    --bs-btn-disabled-border-color:gray;
+}
+
+.btn-secondary{
+    --bs-btn-bg: #ffffff;
+    --bs-btn-color: #e15206;
+    --bs-btn-border-color: #e15206;
+    
+    --bs-btn-hover-bg: #e15206;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #e15206;
+    
+    --bs-btn-active-bg: #e15206;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-border-color: #e15206;
+    
+    --bs-btn-disabled-color:gray;
+    --bs-btn-disabled-bg:white;
+    --bs-btn-disabled-border-color:gray;
+}
+
+
+.btn-info{
+    --bs-btn-bg: #ffffff;
+    --bs-btn-color: silver;
+    --bs-btn-border-color: silver;
+    
+    --bs-btn-hover-bg: white;
+    --bs-btn-hover-color: gray;
+    --bs-btn-hover-border-color: gray;
+    
+    --bs-btn-active-bg: #ffffff;
+    --bs-btn-active-color: #e15206;
+    --bs-btn-active-border-color: #e15206;
+    
+    --bs-btn-disabled-bg:white;
+    --bs-btn-disabled-color:gray;
+    --bs-btn-disabled-border-color:gray;
+}
+
+
+.form-check-input:checked[type="checkbox"] {
+  background-color: #e15206; 
+  border-color:#e15206;
+}
+
+
+.text-primary {
+    --bs-primary-rgb:  	225,82,6;
+}
+
+
+
+
+input[type=radio] {
+    accent-color:#e15206;
+}
+
+
+
+.accordion-button:not(.collapsed){
+   --bs-accordion-active-bg:#e15206;
+   color:white;
+    
+}
+
+.accordion-body{
+    border:1px solid #e15206;
+}
